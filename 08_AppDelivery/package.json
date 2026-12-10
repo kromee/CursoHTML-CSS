@@ -231,7 +231,7 @@
     "get-value": "^2.0.6",
     "gifsicle": "^5.3.0",
     "github-from-package": "^0.0.0",
-    "glob": "^7.2.3",
+    "glob": "^14.0.6",
     "glob-parent": "^3.1.0",
     "glob-stream": "^6.1.0",
     "glob-watcher": "^5.0.5",
